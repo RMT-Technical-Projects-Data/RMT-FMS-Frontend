@@ -100,9 +100,9 @@ const ArchiveView: React.FC<ArchiveViewProps> = ({
               Back
             </button>
           )}
-          <p className="text-sm text-muted">
-            Archived files keep their folder path.
-          </p>
+          {!selectedFolderId && (
+            <p className="text-sm text-muted">Archived documents</p>
+          )}
         </div>
       </div>
 
@@ -144,7 +144,6 @@ const ArchiveView: React.FC<ArchiveViewProps> = ({
                         >
                           {folder.name}
                         </p>
-                        <p className="text-[12px] text-muted">Archive path</p>
                       </div>
                       <div
                         className="relative shrink-0 ml-auto"
